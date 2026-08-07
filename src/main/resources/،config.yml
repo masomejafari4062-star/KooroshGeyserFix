@@ -1,0 +1,9 @@
+bedrock-message:
+  - "§a✔ Bedrock 1.21.51 Connected"
+  - "§7KooroshGeyserFix 3.0"
+
+java-message:
+  - "§b✔ Java Connected"
+
+settings:
+  check-plugins: true
